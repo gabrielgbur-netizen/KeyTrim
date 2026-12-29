@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+# Preserve the exact bytes of the license embedded in the Windows release.
+LICENSE.txt -text whitespace=cr-at-eol
+# Labels are concatenated with numbers, so trailing spaces are significant.
+KeyTrim/Words.tsv whitespace=-blank-at-eol

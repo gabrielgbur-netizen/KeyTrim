@@ -1,0 +1,29 @@
+# Lokalna kompilacja, instalatory i zrzuty z testów
+/build/
+/bin/
+/obj/
+*.exe
+*.msi
+*.cab
+*.pdb
+*.zip
+*.log
+
+# Ustawienia i nagrania użytkownika
+*.keytrim
+*.ksm
+preferences.ini
+Macros/
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+
+# Edytory i Windows
+.vs/
+.idea/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini

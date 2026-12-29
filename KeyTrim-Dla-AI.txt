@@ -1,0 +1,74 @@
+KEYTRIM 1.2.2  |  Jak zlecić zmianę innemu AI
+
+Załącz do rozmowy KeyTrim-Source.zip i wklej poniższą wiadomość.
+W miejsce tekstu w nawiasach wpisz, co ma się zmienić. Możesz dołączyć zrzut ekranu.
+Przy pracy z AI na tym samym komputerze możesz wskazać mu rozpakowany katalog projektu.
+Do modyfikacji wystarczą źródła. Nie wysyłaj swoich nagrań, ustawień ani haseł.
+
+—— WIADOMOŚĆ DO SKOPIOWANIA ——
+
+Pracuj na załączonym projekcie KeyTrim dla Windows. Rozpakuj KeyTrim-Source.zip
+do nowego katalogu roboczego i przeczytaj README.md oraz KeyTrim-Dla-AI.txt.
+Chcę wprowadzić taką zmianę w aplikacji
+[Opisz, gdzie klikam, co dzieje się teraz i jaki ma być efekt.]
+
+Edytuj istniejący projekt w C# i WPF. Zachowaj wygląd, pozostałe funkcje,
+licencję MIT, zgodność z zapisanymi makrami, plikami .keytrim i ustawieniami.
+Uzupełnij tłumaczenia dla wszystkich czterech języków. Nagrywanie ma być
+świadomie uruchamiane, widoczne i łatwe do zatrzymania. Do testów używaj
+tylko sztucznych danych. Nie nadpisuj mojej instalacji ani prywatnych plików.
+
+Dodaj test zmiany. Zbuduj aplikację, uruchom testy i sprawdź instalator.
+Oddaj KeyTrim.exe, KeyTrim-Setup.exe i aktualny KeyTrim-Source.zip.
+Opisz po polsku, co zmieniłeś, jak to sprawdzić i czego nie udało się przetestować.
+Jeśli nie masz środowiska Windows, oddaj zmienione źródła i podaj polecenia,
+które pozwolą dokończyć kompilację i testy w Windows.
+
+—— KONIEC WIADOMOŚCI ——
+
+Mapa projektu
+
+• KeyTrim/Window.xaml, Editor.cs i Actions.cs — wygląd i obsługa okna.
+• KeyTrim/WindowBounds.cs — maksymalizacja względem obszaru roboczego monitora.
+• KeyTrim/Timeline.cs i Gestures.cs — rysowanie osi, uchwyty, odstępy i cięcie.
+• KeyTrim/TimingEditor.cs i Retiming.cs — edycja czasów w milisekundach.
+• KeyTrim/Sequence.cs i SequencePlan.cs — łączenie i powtarzanie makr.
+• KeyTrim/Model.cs i Transfer.cs — biblioteka, edycja danych, import i eksport.
+• KeyTrim/Transport.cs i PlaybackRibbon.cs — obsługa odtwarzania i nakładka.
+• KeyTrim/Settings.cs, Locale.cs i Words.tsv — opcje i teksty PL, EN, DE, ES.
+• Setup/ — kreator instalacji i generator pakietu MSI.
+• Tests/ — testy aplikacji i instalatora.
+
+Kompilacja i testy
+
+Użyj Windows, PowerShell, .NET SDK 8 lub nowszego, .NET Framework 4.7.2
+lub nowszego oraz makecab.exe. Pracuj w katalogu zawierającym Build.ps1.
+Skrypty korzystają z Roslyn i WPF bez pobierania zależności z sieci.
+
+1. Zbuduj wersję testową i uruchom testy podstawowe.
+   .\Build.ps1 -Tests
+   .\build\Checks.exe
+
+2. Po zmianach osi czasu zbadaj długie nagrania. Po zmianach układu
+   sprawdź okno na dostępnych monitorach. Druga próba otwiera okno testowe.
+   .\build\Checks.exe timeline
+   .\build\Checks.exe window
+
+3. Sprawdź widoki instalatora i zgodę bez instalowania produktu.
+   .\Package.ps1 -TestUI
+   .\build\SetupChecks.exe
+
+4. Na końcu zbuduj wydanie. Po błędzie przerwij i popraw przyczynę.
+   .\Package.ps1
+
+W katalogu build powstaną trzy pliki dystrybucyjne. Sprawdź też, czy można
+rozpakować nowy ZIP do pustego katalogu i powtórzyć kompilację. Przy wydawaniu
+nowej wersji uaktualnij numery w aplikacji, manifeście, słowniku i instalatorze.
+Dla aktualizacji typu major upgrade MSI wygeneruj nowe kody produktu dla
+programu i osobnego pakietu testowego. Uzgodnij kody w Setup/Pack.cs,
+Setup/Install.cs oraz Tests/SetupChecks.cstest. Zachowaj UpgradeCode,
+rozpoznawanie wcześniejszych wersji i obsługę starszej biblioteki.
+Sprawdź aktualizację na oddzielnej instalacji testowej.
+
+Po każdej zmianie zachowaj najnowszy KeyTrim-Source.zip. Przy kolejnej
+modyfikacji przekaż właśnie ten plik, aby nie stracić wcześniejszych zmian.

@@ -1,0 +1,23 @@
+KeyTrim 1.2   /   Uso y privacidad
+
+Licencia y distribución
+
+El código, el instalador y la documentación usan la licencia MIT. Puedes usarlos, modificarlos y compartirlos. Conserva los avisos de autoría y licencia en las copias y partes sustanciales. El texto en inglés que sigue detalla las garantías y la responsabilidad. Este aviso no añade restricciones ni limita derechos irrenunciables. El logotipo K suministrado se generó en ChatGPT. La licencia del código no otorga derechos sobre marcas ajenas.
+
+Grabación
+
+Tras confirmar y finalizar la cuenta atrás, KeyTrim registra cuándo se pulsan y sueltan teclas y botones, tiempos, posiciones, desplazamiento y, opcionalmente, movimiento del cursor. La grabación sigue en otras ventanas y al minimizar. El contador permanece visible. F8 o Detener finaliza la grabación.
+
+No introduzcas contraseñas, códigos de acceso ni datos privados. Incluso los caracteres ocultos pueden quedar registrados. Graba tus acciones. Avisa a otras personas y obtén su consentimiento antes de grabarlas. La aceptación en el instalador no lo sustituye.
+
+Datos locales
+
+Sin telemetría, envío de datos, vídeo ni audio. La grabación permanece en memoria hasta guardarla. Windows protege las macros y atajos para tu cuenta. Quien use esa cuenta puede acceder a ellos. Se guardan en %LOCALAPPDATA%\KeyTrim\Macros o en la carpeta existente KeyStrike\Macros si aún no hay biblioteca de KeyTrim. Los cambios allí afectan a ambas versiones. Ajustes en %LOCALAPPDATA%\KeyTrim\preferences.ini. Los datos permanecen al desinstalar. Borra las macros desde la biblioteca. El instalador incluye el código fuente sin grabaciones personales.
+
+Compartir
+
+La exportación crea un archivo .keytrim legible con teclas, tiempos, posición inicial y acciones del ratón sin la protección de la biblioteca de Windows. Revisa los datos antes de compartir. Las importaciones se abren como borradores sin atajos. Comprueba todas las acciones antes de reproducir. Las macros pueden ejecutar comandos reales. Las últimas teclas reproducidas aparecen en pantalla. Las macros combinadas y los archivos exportados son copias independientes que permanecen al borrar el original.
+
+Reproducción
+
+Usa primero la vista previa. La reproducción envía acciones reales a la ventana activa. Comprueba el teclado y el cursor. Esc la detiene. Respeta las reglas de los servicios. Los atajos activos funcionan en segundo plano sin iniciar la grabación. Ctrl + Shift + F12 desactiva todos los atajos. Actívalos de nuevo al reiniciar.

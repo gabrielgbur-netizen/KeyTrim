@@ -1,0 +1,31 @@
+KeyTrim 1.2   /   Zasady korzystania i prywatność
+
+Licencja i udostępnianie
+
+Kod aplikacji, instalator i dokumentacja są dostępne na licencji MIT. Możesz ich używać, zmieniać je i udostępniać. Zachowaj informację o prawach autorskich oraz pełny tekst licencji w kopiach i istotnych częściach programu. Szczegóły, w tym ograniczenia gwarancji i odpowiedzialności, zawiera angielski tekst w LICENSE.txt. Niniejsze informacje nie dodają warunków do licencji MIT ani nie wyłączają praw, których nie można wyłączyć zgodnie z prawem.
+
+Logo z literą K zostało wygenerowane w ChatGPT i dostarczone do projektu. Licencja na kod nie nadaje praw do cudzych znaków towarowych. Projekt jest niezależny.
+
+Co robi aplikacja
+
+Po potwierdzeniu nagrywania i zakończeniu odliczania program rejestruje wciśnięcia i zwolnienia klawiszy, ich czas, przyciski i pozycje myszy, przewijanie oraz opcjonalnie ruch kursora. Rejestrowanie działa również w innych oknach, gdy edytor jest zminimalizowany. Widoczny pasek pokazuje czas nagrania. Zatrzymasz je przyciskiem Stop lub klawiszem F8.
+
+Nie wpisuj podczas nagrania haseł, kodów logowania ani poufnych danych. Program może zarejestrować takie znaki także w polach, które zasłaniają wpisywany tekst. Nagrywaj własne działania. Przed nagraniem innej osoby poinformuj ją o zakresie nagrania i uzyskaj jej zgodę. Potwierdzenie w instalatorze nie zastępuje zgody innej osoby.
+
+Dane lokalne
+
+Ustawienia języka, odliczania i ruchu kursora są w pliku %LOCALAPPDATA%\KeyTrim\preferences.ini. Jeśli masz bibliotekę KeyStrike i nie masz jeszcze biblioteki KeyTrim, program korzysta z istniejącego folderu %LOCALAPPDATA%\KeyStrike\Macros. Zmiany makr w tym folderze są widoczne w obu wersjach.
+
+Aplikacja nie wysyła nagrań do twórców, nie ma telemetrii i nie nagrywa obrazu ani dźwięku. Dane bieżącego nagrania trafiają do pamięci. Zapisane makra i przypisane skróty są chronione przez Windows dla bieżącego użytkownika i przechowywane w folderze %LOCALAPPDATA%\KeyTrim\Macros. Osoba korzystająca z Twojego konta Windows może otworzyć je w programie.
+
+Makra można usuwać z biblioteki. Odinstalowanie pozostawia zapisane nagrania, więc jeśli chcesz je usunąć, zrób to przed odinstalowaniem. Instalator zawiera kod źródłowy, bez Twoich makr.
+
+Udostępnianie
+
+Wybranie „Eksportuj” tworzy czytelny plik .keytrim w wybranym miejscu. Może zawierać wpisywany tekst, czasy, pozycję początkową i działania myszy. Ten plik nie korzysta z ochrony biblioteki Windows. Sprawdź zawartość przed przekazaniem. Import otwiera szkic bez skrótu. Przed odtwarzaniem sprawdź wszystkie akcje. Obce makra mogą wykonywać rzeczywiste polecenia. Nakładka wyświetla ostatnie odtwarzane przyciski na ekranie. Połączone makra zawierają niezależne kopie nagrań. Usunięcie nagrania z biblioteki nie usuwa wyeksportowanych plików ani innych kopii.
+
+Odtwarzanie i skróty
+
+Odtwarzanie może wywoływać rzeczywiste działania w aktywnym oknie. Najpierw obejrzyj zaznaczenie przez Podgląd. Sprawdź układ klawiatury, położenie okna i kursora. Przerwij odtwarzanie przez Esc. Przed użyciem makr w cudzych usługach sprawdź ich zasady.
+
+Po włączeniu skrótu aplikacja rozpoznaje przypisany przycisk również w tle. Samo włączenie skrótu nie rozpoczyna nagrywania. Ctrl + Shift + F12 wyłącza wszystkie skróty. Po ponownym uruchomieniu programu skróty wymagają ponownego włączenia.

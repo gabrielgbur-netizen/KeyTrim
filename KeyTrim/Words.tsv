@@ -1,0 +1,325 @@
+# pl	en	de	es
+Instalator KeyTrim	KeyTrim Setup	KeyTrim-Setup	Instalador de KeyTrim
+Studio makr dla Windows	Macro studio for Windows	Makro-Studio für Windows	Estudio de macros para Windows
+Wersja 1.2.2    ·    Open source	Version 1.2.2    ·    Open source	Version 1.2.2    ·    Open Source	Versión 1.2.2    ·    Código abierto
+KROK 1 Z 2	STEP 1 OF 2	SCHRITT 1 VON 2	PASO 1 DE 2
+KROK 2 Z 2	STEP 2 OF 2	SCHRITT 2 VON 2	PASO 2 DE 2
+Język	Language	Sprache	Idioma
+Zainstaluj KeyTrim	Install KeyTrim	KeyTrim installieren	Instalar KeyTrim
+Nagraj klawiaturę i mysz, przytnij sekwencję na osi czasu i uruchamiaj ją jednym skrótem.	Record keys and mouse actions, trim the sequence on the timeline and play it with one shortcut.	Tastatur und Maus aufnehmen, auf der Zeitleiste kürzen und per Tastenkürzel abspielen.	Graba el teclado y el ratón, recorta la secuencia en la línea de tiempo y ejecútala con un atajo.
+Folder instalacji	Install folder	Zielordner	Carpeta de instalación
+Dla bieżącego użytkownika  ·  ok. 5 MB	For the current user  ·  about 5 MB	Für dieses Konto  ·  ca. 5 MB	Para el usuario actual  ·  aprox. 5 MB
+Aplikacja, skrót w menu Start i kod źródłowy	App, Start menu shortcut and source code	App, Startmenüeintrag und Quellcode	Aplicación, acceso en Inicio y código fuente
+Utwórz skrót na pulpicie	Create a desktop shortcut	Desktopverknüpfung erstellen	Crear un acceso directo en el escritorio
+Licencja i prywatność	License and privacy	Lizenz und Datenschutz	Licencia y privacidad
+Nagrywanie wymaga osobnego uruchomienia. Działa też w tle i może obejmować hasła. Makra zostają na komputerze.	Recording starts only when you request it. It continues in the background and can capture passwords. Macros stay on your PC.	Du startest jede Aufnahme selbst. Sie läuft auch im Hintergrund und kann Passwörter erfassen. Makros bleiben auf deinem PC.	Tú inicias cada grabación. Continúa en segundo plano y puede incluir contraseñas. Las macros se guardan en tu equipo.
+Akceptuję licencję MIT i potwierdzam zapoznanie się z zasadami korzystania i prywatności.	I accept the MIT license and have read the usage and privacy notice.	Ich akzeptiere die MIT-Lizenz und habe die Nutzungs- und Datenschutzhinweise gelesen.	Acepto la licencia MIT y confirmo que he leído las normas de uso y el aviso de privacidad.
+Gotowe!	Ready!	Fertig!	¡Listo!
+Dalej   →	Next   →	Weiter   →	Siguiente   →
+Anuluj	Cancel	Abbrechen	Cancelar
+Zamknij	Close	Schließen	Cerrar
+Zamknij okno KeyTrim, a potem ponów instalację.	Close KeyTrim and try again.	Schließe KeyTrim und versuche es erneut.	Cierra KeyTrim y vuelve a intentarlo.
+Folder zawiera już plik KeyTrim.exe z innej instalacji. Sprawdź jego zawartość przed kontynuacją.	This folder already contains a different KeyTrim.exe. Check the folder before continuing.	Der Ordner enthält bereits eine andere KeyTrim.exe. Prüfe den Ordner, bevor du fortfährst.	La carpeta ya contiene otro archivo KeyTrim.exe. Revisa la carpeta antes de continuar.
+Trwa inna instalacja. Zaczekaj na jej zakończenie.	Wait for the other installation to finish.	Warte, bis die andere Installation abgeschlossen ist.	Espera a que termine la otra instalación.
+Zasady tego komputera nie pozwalają na instalację tego pakietu.	This computer's policy blocks this installation.	Die Richtlinien dieses Computers blockieren die Installation.	Las directivas de este equipo impiden la instalación.
+Instalator Windows zwrócił kod 	Windows Installer returned code 	Windows Installer meldet den Code 	Windows Installer devolvió el código 
+. Sprawdź, czy folder jest dostępny i czy KeyTrim jest zamknięty.	. Make sure the folder is accessible and KeyTrim is closed.	. Prüfe den Zugriff auf den Ordner und schließe KeyTrim.	. Comprueba el acceso a la carpeta y cierra KeyTrim.
+Windows nie potwierdził obecności pliku aplikacji.	Windows could not find the installed file.	Windows hat die installierte Datei nicht gefunden.	Windows no encontró el archivo instalado.
+Instalator KeyTrim jest już otwarty.	KeyTrim Setup is already open.	Das KeyTrim-Setup ist bereits geöffnet.	El instalador de KeyTrim ya está abierto.
+Odśwież instalację	Repair KeyTrim	KeyTrim reparieren	Reparar KeyTrim
+INSTALOWANIE	INSTALLING	INSTALLATION	INSTALANDO
+ZAKOŃCZONO	COMPLETE	FERTIG	FINALIZADO
+UWAGA	ATTENTION	HINWEIS	ATENCIÓN
+Zainstaluj	Install	Installieren	Instalar
+Uruchom KeyTrim	Launch KeyTrim	KeyTrim starten	Abrir KeyTrim
+Spróbuj ponownie	Try again	Erneut versuchen	Reintentar
+←   Wstecz	←   Back	←   Zurück	←   Atrás
+Instalowanie…	Installing…	Installation läuft…	Instalando…
+Wszystko gotowe!	You're all set!	Alles bereit!	¡Todo listo!
+Nie udało się zainstalować	Installation failed	Installation fehlgeschlagen	Error de instalación
+Windows kopiuje aplikację i kod źródłowy oraz tworzy wybrane skróty.	Windows is copying the app and source code and creating the selected shortcuts.	Windows kopiert die App und den Quellcode und erstellt die gewählten Verknüpfungen.	Windows está copiando la aplicación y el código fuente y creando los accesos seleccionados.
+KeyTrim znajdziesz w menu Start. Zacznij od przykładu „Powitanie” lub nagraj własną sekwencję klawiszy.	Find KeyTrim in the Start menu. Try the “Greeting” example or record your own sequence.	Du findest KeyTrim im Startmenü. Probiere das Beispiel „Begrüßung“ aus oder nimm eine eigene Sequenz auf.	Encontrarás KeyTrim en Inicio. Prueba el ejemplo «Saludo» o graba tu propia secuencia.
+Studio makr	Macro studio	Makro-Studio	Estudio de macros
+Wyłącz wszystkie skróty  ·  Ctrl + Shift + F12	Disable all shortcuts  ·  Ctrl + Shift + F12	Alle Kürzel ausschalten  ·  Ctrl + Shift + F12	Desactivar todos los atajos  ·  Ctrl + Shift + F12
+Skróty wyłączone	Shortcuts off	Kürzel aus	Atajos inactivos
+Jak korzystać z KeyTrim?	How to use KeyTrim	KeyTrim verwenden	Cómo usar KeyTrim
+Ustawienia	Settings	Einstellungen	Ajustes
+Minimalizuj	Minimize	Minimieren	Minimizar
+Maksymalizuj lub przywróć	Maximize or restore	Maximieren oder wiederherstellen	Maximizar o restaurar
+Utwórz pusty projekt   Ctrl + N	New empty project   Ctrl + N	Neues leeres Projekt   Ctrl + N	Nuevo proyecto vacío   Ctrl + N
+Nowe makro	New macro	Neues Makro	Nueva macro
+BIBLIOTEKA	LIBRARY	BIBLIOTHEK	BIBLIOTECA
+Ruch kursora	Cursor movement	Mausbewegung	Movimiento
+Wyłącz, żeby nagrywać tylko klawisze, kliknięcia i przewijanie.	Turn off to record only keys, clicks and scrolling.	Ausschalten, um nur Tasten, Klicks und Scrollen aufzunehmen.	Desactívalo para grabar solo teclas, clics y desplazamiento.
+Podczas nagrywania	During recording	Bei der Aufnahme	Durante la grabación
+Pole testowe	Test area	Testfeld	Área de prueba
+Wyczyść pole testowe	Clear test area	Testfeld leeren	Borrar prueba
+Kliknij tutaj i użyj skrótu	Click here and use a shortcut	Hier klicken und Kürzel testen	Haz clic y prueba el atajo
+Zmień nazwę   F2	Rename   F2	Umbenennen   F2	Cambiar nombre   F2
+Usuń makro	Delete macro	Makro löschen	Eliminar macro
+Zapisz jako kopię	Save a copy	Kopie speichern	Guardar copia
+Zapisz makro   Ctrl + S	Save macro   Ctrl + S	Makro speichern   Ctrl + S	Guardar macro   Ctrl + S
+Zapisz	Save	Speichern	Guardar
+Rozpocznij nowe nagranie   F8	Record a new macro   F8	Aufnahme starten   F8	Iniciar grabación   F8
+Nagraj	Record	Aufnehmen	Grabar
+Oś czasu	Timeline	Zeitleiste	Línea de tiempo
+Podgląd na osi bez wysyłania klawiszy i kliknięć   Spacja	Preview without sending keys or clicks   Space	Vorschau ohne Eingaben   Leertaste	Vista previa sin enviar teclas ni clics   Espacio
+Podgląd	Preview	Vorschau	Vista previa
+Edytuj czas w milisekundach   Dwuklik na przycisku	Edit milliseconds   Double-click a button	Millisekunden bearbeiten   Doppelklick auf eine Taste	Editar milisegundos   Doble clic en un botón
+Tryb precyzyjny	Precision mode	Feinabstimmung	Modo preciso
+Cofnij zmianę   Ctrl + Z	Undo   Ctrl + Z	Rückgängig   Ctrl + Z	Deshacer   Ctrl + Z
+Ponów zmianę   Ctrl + Y	Redo   Ctrl + Y	Wiederholen   Ctrl + Y	Rehacer   Ctrl + Y
+Oddal	Zoom out	Verkleinern	Alejar
+Przybliż	Zoom in	Vergrößern	Acercar
+Dopasuj do okna	Fit to window	Ans Fenster anpassen	Ajustar a ventana
+Od	From	Von	De
+Początek w minutach i sekundach lub samych sekundach	Start in minutes and seconds or just seconds	Start in Minuten und Sekunden oder nur Sekunden	Inicio en minutos y segundos o solo segundos
+do	to	bis	a
+Koniec w minutach i sekundach lub samych sekundach	End in minutes and seconds or just seconds	Ende in Minuten und Sekunden oder nur Sekunden	Final en minutos y segundos o solo segundos
+Zaznacz całość  ·  prawy przycisk na osi	Select all  ·  right-click the timeline	Alles auswählen  ·  Rechtsklick auf die Zeitleiste	Seleccionar todo  ·  clic derecho en la línea
+Całość	All	Alles	Todo
+Zachowaj tylko zaznaczony fragment	Keep selection only	Nur Auswahl behalten	Conservar solo la selección
+Przytnij	Trim	Kürzen	Recortar
+Poprzedni przycisk	Previous button	Vorherige Taste	Botón anterior
+Następny przycisk	Next button	Nächste Taste	Botón siguiente
+Od początku nagrania. Przesuwa tylko ten przycisk.	From recording start. Moves only this button.	Ab Aufnahmebeginn. Verschiebt nur diese Taste.	Desde el inicio de la grabación. Solo mueve este botón.
+Początek	Start	Start	Inicio
+Od początku poprzedniej akcji. Przesuwa także kolejne akcje.	From the previous action's start. Also shifts subsequent actions.	Ab Beginn der letzten Aktion. Verschiebt auch Folgeaktionen.	Desde el inicio de la acción anterior. También desplaza las siguientes.
+Odstęp	Interval	Abstand	Intervalo
+Od zwolnienia poprzedniego przycisku na tej ścieżce. Wartość ujemna oznacza nakładanie.	From the previous release on this track. Negative values mean overlap.	Ab dem letzten Loslassen in dieser Spur. Negative Werte zeigen Überschneidungen.	Desde que se soltó el botón anterior en esta pista. Un valor negativo indica solapamiento.
+Przerwa	Gap	Pause	Pausa
+Od wciśnięcia do zwolnienia przycisku.	Time from press to release.	Zeit vom Drücken bis zum Loslassen.	Desde que pulsas hasta que sueltas.
+Trzymanie	Hold	Haltedauer	Duración
+Zastosuj	Apply	Anwenden	Aplicar
+Zastosuj zmiany   Enter	Apply changes   Enter	Anwenden   Enter	Aplicar cambios   Intro
+Zamknij tryb precyzyjny	Close precision mode	Feinabstimmung schließen	Cerrar modo preciso
+Zdarzenia	Events	Ereignisse	Eventos
+Przeciągnij po klawiszach	Drag across keys	Über Tasten ziehen	Arrastra sobre las teclas
+CZAS	TIME	ZEIT	TIEMPO
+AKCJA	ACTION	AKTION	ACCIÓN
+ODSTĘP	INTERVAL	ABSTAND	INTERVALO
+Od początku poprzedniej akcji	Since the previous action started	Ab Beginn der letzten Aktion	Desde el inicio de la acción anterior
+TRZYMANIE	HOLD	HALTEN	DURACIÓN
+Czas od wciśnięcia do puszczenia przycisku	Time from press to release	Zeit vom Drücken bis zum Loslassen	Tiempo entre pulsar y soltar
+Skrót	Shortcut	Kürzel	Atajo
+Aktywuj skrót do tego makra	Enable this macro's shortcut	Kürzel für dieses Makro aktivieren	Activar el atajo de esta macro
+Naciśnij klawisz lub przycisk myszy	Press a key or mouse button	Taste oder Maustaste drücken	Pulsa una tecla o botón del ratón
+Przypisz skrót	Set shortcut	Kürzel festlegen	Asignar atajo
+Usuń skrót	Remove shortcut	Kürzel entfernen	Eliminar atajo
+Odtwórz	Play	Abspielen	Reproducir
+Zapis lokalny	Local storage	Lokal gespeichert	Guardado local
+Naciśnij klawisz lub kliknij tutaj	Press a key or click here	Taste drücken oder hier klicken	Pulsa una tecla o haz clic aquí
+Język aplikacji	App language	Sprache	Idioma
+Odliczanie przed nagrywaniem	Recording countdown	Countdown vor der Aufnahme	Cuenta atrás para grabar
+Odliczanie przed odtwarzaniem	Playback countdown	Countdown vor der Wiedergabe	Cuenta atrás para reproducir
+Nagrywaj ruch kursora	Record cursor movement	Mausbewegung aufnehmen	Grabar el movimiento del cursor
+Kliknięcia i przewijanie będą nagrywane również przy wyłączonym ruchu kursora.	Clicks and scrolling are recorded even when cursor movement is off.	Klicks und Scrollen werden auch ohne Mausbewegungen aufgenommen.	Se graban los clics y el desplazamiento aunque desactives el movimiento del cursor.
+Powitanie	Greeting	Begrüßung	Saludo
+Start za {0} s   ·   Esc zatrzymuje	Starts in {0} s   ·   Esc stops	Start in {0} s   ·   Esc stoppt	En {0} s   ·   Esc detiene
+Uruchom w aktywnym oknie po {0} s. Esc zatrzymuje odtwarzanie.	Play in the active window after {0} s. Esc stops playback.	Nach {0} s im aktiven Fenster abspielen. Esc stoppt die Wiedergabe.	Reproduce en la ventana activa tras {0} s. Esc detiene la reproducción.
+Nie udało się zapisać ustawień. 	Could not save settings. 	Einstellungen konnten nicht gespeichert werden. 	No se pudieron guardar los ajustes. 
+Ustawienia dotyczą tego konta Windows.	Settings apply to this Windows account.	Einstellungen für dieses Windows-Konto.	Los ajustes se aplican a esta cuenta de Windows.
+Zapisano ustawienia.	Settings saved.	Einstellungen gespeichert.	Ajustes guardados.
+KeyTrim jest już otwarty. Wybierz okno na pasku zadań.	KeyTrim is already open. Select it on the taskbar.	KeyTrim ist bereits geöffnet. Wähle es in der Taskleiste aus.	KeyTrim ya está abierto. Selecciónalo en la barra de tareas.
+Pominięto nieczytelne nagrania (	Skipped unreadable recordings (	Unlesbare Aufnahmen übersprungen (	Grabaciones ilegibles omitidas (
+). Pliki zostały zachowane.	). Files were kept.	). Dateien blieben erhalten.	). Se conservaron los archivos.
+Przykład  ·  Przeciągnij od „c” do ostatniego „c”, a następnie kliknij „Przytnij”.	Example  ·  Drag from the first “c” to the last “c” in the key strip, then click Trim.	Beispiel  ·  Ziehe in der Tastenleiste vom ersten bis zum letzten „c“ und klicke auf Kürzen.	Ejemplo  ·  Arrastra de la primera «c» a la última «c» en la tira de teclas y pulsa Recortar.
+Kliknij „Nagraj”. Start po {0} s. F8 kończy nagranie.	Click Record. Starts after {0} s. F8 stops recording.	Klicke auf Aufnehmen. Start nach {0} s. F8 beendet die Aufnahme.	Pulsa Grabar. Empieza en {0} s. F8 detiene la grabación.
+Wybierz zakres na osi lub kliknij pierwszą i z Shiftem ostatnią akcję.	Select a range on the timeline or click the first action and Shift-click the last.	Wähle einen Bereich oder klicke die erste und mit Shift die letzte Aktion an.	Selecciona un tramo o pulsa la primera acción y luego Mayús y la última.
+Niezapisane	Unsaved	Ungespeichert	Sin guardar
+Przykład	Example	Beispiel	Ejemplo
+Nowe	New	Neu	Nueva
+    ·    Klawisze  	    ·    Keys  	    ·    Tasten  	    ·    Teclas  
+    ·    Kliknięcia  	    ·    Clicks  	    ·    Klicks  	    ·    Clics  
+Gotowe do nagrania	Ready to record	Aufnahmebereit	Listo para grabar
+Odtwórz fragment	Play selection	Auswahl abspielen	Reproducir tramo
+Podaj początek i koniec w granicach nagrania. Możesz wpisać np. 1,25.	Enter a start and end within the recording, e.g. 1.25.	Gib Start und Ende innerhalb der Aufnahme ein, z. B. 1,25.	Indica el inicio y final dentro de la grabación, por ejemplo 1,25.
+Nagraj pierwszą sekwencję	Record your first sequence	Erste Sequenz aufnehmen	Graba tu primera secuencia
+Ruch kursora na ścieżce myszy	Cursor movement on the mouse track	Bewegung auf der Mausspur	Movimiento en la pista del ratón
+Więcej akcji w tabeli	More actions in the table	Mehr Aktionen in der Tabelle	Más acciones en la tabla
+W tym fragmencie nie ma żadnych akcji.	No actions in this range.	Keine Aktionen in diesem Bereich.	No hay acciones en este tramo.
+Zachowano zaznaczony fragment. Ctrl + Z cofa przycięcie.	Selection kept. Ctrl + Z undoes the trim.	Auswahl behalten. Ctrl + Z macht den Schnitt rückgängig.	Selección conservada. Ctrl + Z deshace el recorte.
+Ponowiono zmianę.	Change redone.	Änderung wiederholt.	Cambio rehecho.
+Cofnięto zmianę.	Change undone.	Änderung rückgängig gemacht.	Cambio deshecho.
+Po zapisaniu makra znajdziesz je tutaj.	Your saved macros appear here.	Gespeicherte Makros erscheinen hier.	Aquí aparecerán tus macros guardadas.
+Szkic	Draft	Entwurf	Borrador
+Bez skrótu	No shortcut	Kein Kürzel	Sin atajo
+Makro 	Macro 	Makro 	Macro 
+Odrzucić zmiany?	Discard changes?	Änderungen verwerfen?	¿Descartar cambios?
+Makro „	The macro “	Das Makro „	La macro «
+” ma niezapisane zmiany. Wybierz „Anuluj”, jeśli chcesz je najpierw zapisać.	” has unsaved changes. Choose Cancel to save them first.	“ hat ungespeicherte Änderungen. Wähle Abbrechen, um sie zuerst zu speichern.	» tiene cambios sin guardar. Pulsa Cancelar para guardarlos primero.
+Odrzuć zmiany	Discard	Verwerfen	Descartar
+ — kopia	 — copy	 — Kopie	 — copia
+Błąd zapisu. 	Save failed. 	Speichern fehlgeschlagen. 	Error al guardar. 
+Zapisano „	Saved “	Makro „	Se guardó «
+” na tym komputerze.	” on this computer.	“ auf diesem PC gespeichert.	» en este equipo.
+Usunąć makro?	Delete macro?	Makro löschen?	¿Eliminar macro?
+Nagranie „	The recording “	Die Aufnahme „	La grabación «
+” i jego skrót zostaną usunięte z tego komputera.	” and its shortcut will be removed from this computer.	“ und ihr Kürzel werden von diesem PC gelöscht.	» y su atajo se eliminarán del equipo.
+Usuń	Delete	Löschen	Eliminar
+Błąd usuwania. 	Delete failed. 	Löschen fehlgeschlagen. 	Error al eliminar. 
+Usunięto makro.	Macro deleted.	Makro gelöscht.	Macro eliminada.
+   ·   Kliknij, aby zmienić	   ·   Click to change	   ·   Zum Ändern klicken	   ·   Clic para cambiar
+Ustaw klawisz lub przycisk myszy	Set key or mouse button	Taste oder Maustaste wählen	Asignar tecla o botón
+Aktywny również po zminimalizowaniu. Wyzwala całe zapisane makro.	Active even when minimized. Runs the entire saved macro.	Auch minimiert aktiv. Startet das ganze gespeicherte Makro.	Activo al minimizar. Ejecuta la macro guardada completa.
+Wybierz klawisz lub przycisk myszy i włącz skrót przełącznikiem.	Choose a key or mouse button and enable the shortcut.	Wähle eine Taste oder Maustaste und aktiviere das Kürzel.	Elige una tecla o botón y activa el atajo.
+Zapisz makro i włącz skrót przełącznikiem.	Save the macro and enable the shortcut.	Speichere das Makro und aktiviere das Kürzel.	Guarda la macro y activa el atajo.
+Włącz przełącznik, aby używać skrótu w innych oknach.	Turn on to use this shortcut in other windows.	Aktivieren, um das Kürzel in anderen Fenstern zu nutzen.	Actívalo para usar el atajo en otras ventanas.
+Aktywne skróty  ·  	Shortcuts on  ·  	Kürzel aktiv  ·  	Atajos activos  ·  
+Nie można włączyć obsługi skrótów. 	Could not enable shortcuts. 	Kürzel konnten nicht aktiviert werden. 	No se pudieron activar los atajos. 
+Ustaw skrót w panelu po prawej i włącz przełącznik.	Assign a shortcut on the right and turn it on.	Kürzel rechts festlegen und aktivieren.	Asigna un atajo a la derecha y actívalo.
+Wyłączono wszystkie skróty.	All shortcuts disabled.	Alle Kürzel deaktiviert.	Todos los atajos desactivados.
+Skrót wyłączony.	Shortcut disabled.	Kürzel deaktiviert.	Atajo desactivado.
+Ten skrót jest aktywny w makrze „	This shortcut is active for “	Dieses Kürzel ist aktiv für „	El atajo está activo para «
+Skrót aktywny. Ctrl + Shift + F12 wyłącza wszystkie skróty.	Shortcut active. Ctrl + Shift + F12 disables all shortcuts.	Kürzel aktiv. Ctrl + Shift + F12 deaktiviert alle Kürzel.	Atajo activo. Ctrl + Shift + F12 desactiva todos los atajos.
+Włączyć skrót 	Enable shortcut 	Kürzel aktivieren 	¿Activar atajo 
+KeyTrim zapisze makro „	KeyTrim will save “	KeyTrim speichert „	KeyTrim guardará «
+” i włączy skrót. 	” and enable the shortcut. 	“ und aktiviert das Kürzel. 	» y activará el atajo. 
+Ten przycisk poza edytorem uruchomi makro zamiast zwykłego kliknięcia. Ctrl + Shift + F12 wyłącza skróty.	Outside the editor this button runs the macro in place of its normal click. Ctrl + Shift + F12 disables shortcuts.	Außerhalb des Editors startet diese Taste das Makro anstelle eines Klicks. Ctrl + Shift + F12 deaktiviert alle Kürzel.	Fuera del editor el botón ejecutará la macro en lugar del clic habitual. Ctrl + Shift + F12 desactiva los atajos.
+Skrót działa poza edytorem i w polu testowym, gdy aplikacja jest otwarta.	Works outside the editor and in the test area while the app is open.	Bei geöffneter App funktioniert das Kürzel außerhalb des Editors und im Testfeld.	Funciona fuera del editor y en el campo de prueba mientras la aplicación esté abierta.
+Zapisz i włącz	Save and enable	Speichern und aktivieren	Guardar y activar
+Włącz	Enable	Aktivieren	Activar
+Usunięto skrót.	Shortcut removed.	Kürzel entfernt.	Atajo eliminado.
+Przypisano 	Assigned 	Zugewiesen 	Asignado 
+. Włącz skrót przełącznikiem po prawej.	. Enable it on the right.	. Aktiviere das Kürzel rechts.	. Actívalo a la derecha.
+Naciśnij klawisz lub kombinację, np. Ctrl + F6. Aby wybrać przycisk myszy, kliknij nim wewnątrz ramki.	Press a key or combination such as Ctrl + F6. For a mouse button, click inside the box.	Drücke eine Taste oder Kombination wie Ctrl + F6. Klicke für eine Maustaste in den Rahmen.	Pulsa una tecla o combinación como Ctrl + F6. Para elegir un botón del ratón, haz clic dentro del marco.
+Przypisz	Assign	Zuweisen	Asignar
+Czekam na klawisz lub kliknięcie…	Waiting for a key or click…	Warte auf Taste oder Klick…	Esperando una tecla o clic…
+Skrót awaryjny. Wybierz inny.	Reserved for emergencies. Choose another.	Für Notfälle reserviert. Anderes Kürzel wählen.	Reservado para emergencias. Elige otro.
+KeyTrim  ·  Jak zacząć?	KeyTrim  ·  Getting started	KeyTrim  ·  Erste Schritte	KeyTrim  ·  Primeros pasos
+Rozumiem	Got it	Verstanden	Entendido
+Podgląd wstrzymany. Spacja wznawia podgląd.	Preview paused. Press Space to resume.	Vorschau pausiert. Leertaste zum Fortsetzen.	Vista previa en pausa. Espacio para continuar.
+Pauza	Pause	Pause	Pausa
+Podgląd na osi. Klawisze i kliknięcia nie są wysyłane do innych okien.	Preview only. No inputs sent to other windows.	Vorschau ohne Eingaben in anderen Fenstern.	Vista previa sin enviar entradas a otras ventanas.
+Koniec podglądu. „Odtwórz” uruchamia zaznaczenie w wybranym oknie.	Preview finished. Play runs the selection in the chosen window.	Vorschau beendet. Abspielen startet die Auswahl im gewählten Fenster.	Fin de la vista previa. Reproducir ejecuta la selección en la ventana elegida.
+Nagrywanie   ·   F8 kończy	Recording   ·   F8 stops	Aufnahme   ·   F8 stoppt	Grabando   ·   F8 detiene
+Nowe nagranie	New recording	Neue Aufnahme	Nueva grabación
+Za {0} s KeyTrim zacznie nagrywać klawiaturę i mysz także w innych oknach. Na ekranie zostanie widoczny licznik.\n\nNie wpisuj haseł ani prywatnych danych. F8 kończy nagranie. Dopiero przycisk Zapisz zapisze je na dysku.	In {0} s KeyTrim will record keys and mouse actions in all windows. A timer stays visible.\n\nDo not enter passwords or private data. F8 stops recording. Only Save writes it to disk.	In {0} s nimmt KeyTrim Tastatur und Maus in allen Fenstern auf. Ein Timer bleibt sichtbar.\n\nKeine Passwörter oder privaten Daten eingeben. F8 beendet die Aufnahme. Erst Speichern schreibt sie auf den Datenträger.	En {0} s KeyTrim grabará el teclado y el ratón en todas las ventanas. Verás un contador.\n\nNo escribas contraseñas ni datos privados. F8 detiene la grabación. Solo Guardar la escribe en el disco.
+Rozpocznij	Start	Starten	Empezar
+Zaznacz fragment zawierający akcje.	Select a range with actions.	Bereich mit Aktionen auswählen.	Selecciona un tramo con acciones.
+KeyTrim   ·   Nie wpisuj haseł	KeyTrim   ·   No passwords	KeyTrim   ·   Keine Passwörter	KeyTrim   ·   Sin contraseñas
+KeyTrim   ·   Wybierz okno	KeyTrim   ·   Choose a window	KeyTrim   ·   Fenster wählen	KeyTrim   ·   Elige ventana
+Nagrywanie za 	Record in 	Aufnahme in 	Grabación en 
+Odtwarzanie za 	Play in 	Start in 	Reproducción en 
+Nagrywanie automatycznie zatrzymane. Możesz edytować zarejestrowany fragment.	Recording stopped automatically. You can edit the recorded section.	Aufnahme automatisch beendet. Du kannst den Abschnitt bearbeiten.	Grabación detenida automáticamente. Puedes editar el tramo grabado.
+Brak akcji. Poprzednie makro pozostaje otwarte.	No actions. Previous macro kept open.	Keine Aktionen. Vorheriges Makro bleibt geöffnet.	Sin acciones. La macro anterior sigue abierta.
+Anulowano odliczanie.	Countdown canceled.	Countdown abgebrochen.	Cuenta atrás cancelada.
+Pole testowe służy do makr klawiatury. Makra myszy uruchamiaj poza edytorem.	Test keyboard macros here. Run mouse macros outside the editor.	Tastaturmakros hier testen. Mausmakros außerhalb des Editors ausführen.	Prueba macros de teclado aquí. Ejecuta las de ratón fuera del editor.
+KeyTrim   ·   Odtwarzanie	KeyTrim   ·   Playing	KeyTrim   ·   Wiedergabe	KeyTrim   ·   Reproducción
+Odtworzono „	Played “	Abgespielt „	Reproducida «
+Zatrzymano odtwarzanie.	Playback stopped.	Wiedergabe gestoppt.	Reproducción detenida.
+LPM	LMB	LMT	Izq.
+PPM	RMB	RMT	Der.
+ŚPM	MMB	MMT	Med.
+Mysz 4	Mouse 4	Maus 4	Ratón 4
+Mysz 5	Mouse 5	Maus 5	Ratón 5
+Prawy Shift	Right Shift	Shift rechts	Mayús der.
+Prawy Ctrl	Right Ctrl	Strg rechts	Ctrl der.
+Spacja	Space	Leertaste	Espacio
+Prawy Win	Right Win	Win rechts	Win der.
+ odstępu	 interval	 Abstand	 de intervalo
+ trzymania	 held	 gehalten	 pulsado
+ ruchu	 movement	 Bewegung	 de movimiento
+Do 	To 	Bis 	Hasta 
+Klawisz	Key	Taste	Tecla
+Ruch	Move	Bewegung	Mover
+Kliknięcie	Click	Klick	Clic
+Rolka 	Wheel 	Rad 	Rueda 
+Przewijanie	Scroll	Scrollen	Desplazar
+Błędny identyfikator.	Invalid ID.	Ungültige ID.	ID no válido.
+Windows zablokował odtwarzanie. Wybierz zwykłe okno bez uprawnień administratora.	Windows blocked playback. Choose a window without administrator privileges.	Windows blockiert die Wiedergabe. Wähle ein Fenster ohne Administratorrechte.	Windows bloqueó la reproducción. Elige una ventana sin privilegios de administrador.
+Kliknij, aby zmienić przerwę. Liczba ujemna oznacza nakładanie się przycisków.	Click to change the gap. A negative value means the presses overlap.	Klicken, um die Pause zu ändern. Negative Werte bedeuten Überlappung.	Haz clic para cambiar la pausa. Un valor negativo indica solapamiento.
+Przeciągnij, aby przesunąć. Dwuklik otwiera tryb precyzyjny.	Drag to move. Double-click for precision mode.	Ziehen zum Verschieben. Doppelklick zur Feinabstimmung.	Arrastra para mover. Doble clic para el modo preciso.
+Przeciągnij krawędź, aby zmienić czas trzymania.	Drag the edge to change hold time.	Rand ziehen, um die Haltedauer zu ändern.	Arrastra el borde para cambiar la duración.
+Start {0} ms   ·   Trzymanie {1} ms	Start {0} ms   ·   Hold {1} ms	Start {0} ms   ·   Halten {1} ms	Inicio {0} ms   ·   Duración {1} ms
+Klawisze	Keys	Tasten	Teclas
+Mysz	Mouse	Maus	Ratón
+Brak zdarzeń myszy	No mouse events	Keine Mausereignisse	Sin eventos del ratón
+Brak naciśnięć	No key presses	Keine Tastenanschläge	Sin pulsaciones
+Wybierz klawisz lub przycisk myszy.	Choose a key or mouse button.	Taste oder Maustaste wählen.	Elige una tecla o botón.
+Podaj poprawny czas od 0 do 36 000 000 ms.	Enter a time from 0 to 36,000,000 ms.	Wert von 0 bis 36.000.000 ms eingeben.	Introduce de 0 a 36 000 000 ms.
+Początek wypada przed poprzednim przyciskiem.	Start is before the previous press.	Start liegt vor der vorherigen Taste.	El inicio precede a la pulsación anterior.
+Po przesunięciu nagranie przekroczyłoby 10 godzin.	This shift would exceed 10 hours.	Verschiebung würde 10 Stunden überschreiten.	Este cambio superaría las 10 horas.
+Ten sam przycisk jest już wciśnięty do 	Same button already held until 	Dieselbe Taste ist gedrückt bis 	El mismo botón está pulsado hasta 
+Kolejne wciśnięcie tego przycisku zaczyna się w 	Next press of the same button starts at 	Nächster Tastendruck beginnt bei 	La siguiente pulsación empieza en 
+Za krótki odstęp. Dwa wciśnięcia „	Interval too short. Two presses of “	Abstand zu kurz. Zwei Anschläge von „	Intervalo corto. Dos pulsaciones de «
+” nałożyłyby się.	” would overlap.	“ würden sich überschneiden.	» se solaparían.
+Brak pasującego zwolnienia przycisku.	Missing matching release.	Passendes Loslassen fehlt.	Falta la liberación del botón.
+Anulowano edycję.	Edit canceled.	Bearbeitung abgebrochen.	Edición cancelada.
+Początek {0} ms   ·   Odstęp {1} ms   ·   Trzymanie {2} ms   ·   Esc anuluje	Start {0} ms   ·   Interval {1} ms   ·   Hold {2} ms   ·   Esc cancels	Start {0} ms   ·   Abstand {1} ms   ·   Halten {2} ms   ·   Esc bricht ab	Inicio {0} ms   ·   Intervalo {1} ms   ·   Duración {2} ms   ·   Esc cancela
+Przerwa od zwolnienia poprzedniego przycisku. Enter zatwierdza.	Gap since the previous release. Enter applies.	Pause seit dem letzten Loslassen. Enter bestätigt.	Pausa desde la última liberación. Intro confirma.
+Początek przesuwa jeden przycisk. Odstęp i przerwa przesuwają też następne akcje.	Start moves one press. Interval and gap also shift later actions.	Start verschiebt eine Taste. Abstand und Pause verschieben auch Folgeaktionen.	Inicio mueve un botón. Intervalo y pausa también desplazan las acciones siguientes.
+Przeciągnij środek przycisku lub jego krawędź. Kliknij liczbę ms, aby zmienić przerwę.	Drag a button or its edge. Click the ms label to edit the gap.	Taste oder Rand ziehen. Auf die ms-Zahl klicken, um die Pause zu ändern.	Arrastra el botón o el borde. Pulsa los ms para cambiar la pausa.
+Wpisz czas w pełnych milisekundach.	Enter whole milliseconds.	Ganze Millisekunden eingeben.	Introduce milisegundos enteros.
+Czas trzymania musi być liczbą od 0 do 36 000 000 ms.	Hold time must be 0 to 36,000,000 ms.	Haltedauer von 0 bis 36.000.000 ms eingeben.	La duración debe ser de 0 a 36 000 000 ms.
+Zmieni się też czas kolejnych akcji. Enter zatwierdza, Esc anuluje.	Later actions will also move. Enter applies, Esc cancels.	Folgeaktionen werden verschoben. Enter bestätigt, Esc bricht ab.	También se moverán las siguientes acciones. Intro aplica, Esc cancela.
+Enter zatwierdza, Esc anuluje. Strzałki zmieniają czas o 1 ms, z Shiftem o 10 ms.	Enter applies, Esc cancels. Arrows adjust by 1 ms or 10 ms with Shift.	Enter bestätigt, Esc bricht ab. Pfeile ändern um 1 ms, mit Shift um 10 ms.	Intro aplica, Esc cancela. Las flechas ajustan 1 ms o 10 ms con Mayús.
+{0}   ·   Początek {1} ms   ·   Trzymanie {2} ms   ·   Ctrl + Z cofa zmianę	{0}   ·   Start {1} ms   ·   Hold {2} ms   ·   Ctrl + Z to undo	{0}   ·   Start {1} ms   ·   Halten {2} ms   ·   Ctrl + Z macht rückgängig	{0}   ·   Inicio {1} ms   ·   Duración {2} ms   ·   Ctrl + Z deshace
+1. Kliknij Nagraj, potwierdź i wybierz okno. Nagrywanie działa po zminimalizowaniu. Nie wpisuj haseł. F8 kończy nagranie.	1. Click Record, confirm and pick a window. Recording continues while minimized. Never enter passwords. F8 stops recording.	1. Aufnehmen wählen, bestätigen und zum Fenster wechseln. Die Aufnahme läuft minimiert weiter. Keine Passwörter eingeben. F8 beendet die Aufnahme.	1. Pulsa Grabar, confirma y elige una ventana. La grabación sigue al minimizar. No escribas contraseñas. F8 detiene la grabación.
+2. Przeciągnij środek bloku na osi, aby zmienić początek, albo krawędź, aby zmienić trzymanie. Kółko przybliża, Shift z kółkiem przewija.	2. Drag the middle of a block to move it or its edge to change hold time. The wheel zooms. Shift and wheel scroll.	2. Blockmitte zum Verschieben ziehen, Rand für die Haltedauer. Mausrad zoomt, Shift und Mausrad scrollen.	2. Arrastra el centro del bloque para moverlo o el borde para cambiar la duración. La rueda amplía y con Mayús desplaza.
+3. Dwuklik otwiera tryb precyzyjny. Odstęp liczy się od początku poprzedniej akcji. Przerwa na osi liczy się od puszczenia poprzedniego przycisku na tej ścieżce. Kliknij liczbę ms, wpisz czas i naciśnij Enter.	3. Double-click for precision mode. Interval counts from the previous action's start. Gap counts from the previous release on this track. Click the ms label, type a time and press Enter.	3. Doppelklick zur Feinabstimmung. Abstand zählt ab dem letzten Aktionsbeginn. Pause zählt ab dem letzten Loslassen in der Spur. Auf ms klicken, Wert eingeben und Enter drücken.	3. Doble clic para el modo preciso. Intervalo cuenta desde el inicio de la acción anterior. Pausa cuenta desde que soltaste el botón anterior en la pista. Pulsa los ms, escribe el tiempo y pulsa Intro.
+4. Przeciągnij po pasku klawiszy i kliknij Przytnij. Ctrl + Z cofa zmianę. Spacja pokazuje podgląd. Odtwórz wykonuje rzeczywiste akcje. Esc przerywa.	4. Drag across the key strip and click Trim. Ctrl + Z undoes changes. Space previews. Play sends real inputs. Esc stops playback.	4. In der Tastenleiste ziehen und Kürzen wählen. Ctrl + Z macht Änderungen rückgängig. Leertaste zeigt die Vorschau. Abspielen sendet echte Eingaben. Esc stoppt.	4. Arrastra sobre las teclas y pulsa Recortar. Ctrl + Z deshace cambios. Espacio muestra la vista previa. Reproducir envía entradas reales. Esc detiene.
+5. Zapisz, przypisz skrót i włącz go. Puść skrót, aby uruchomić całe makro. Ctrl + Shift + F12 wyłącza wszystkie skróty. Po restarcie włącz je ponownie.	5. Save, assign a shortcut and enable it. Release it to run the full macro. Ctrl + Shift + F12 disables all shortcuts. Enable again after restart.	5. Speichern, Kürzel zuweisen und aktivieren. Loslassen startet das ganze Makro. Ctrl + Shift + F12 deaktiviert alle Kürzel. Nach Neustart erneut aktivieren.	5. Guarda, asigna un atajo y actívalo. Suéltalo para ejecutar toda la macro. Ctrl + Shift + F12 desactiva los atajos. Vuelve a activarlos al reiniciar.
+Usunąć przykład?	Remove the example?	Beispiel entfernen?	¿Eliminar el ejemplo?
+Makro „Powitanie” zniknie z biblioteki. Możesz je przywrócić w ustawieniach.	“Greeting” will disappear from the library. You can restore it in Settings.	„Begrüßung“ wird aus der Bibliothek entfernt. In den Einstellungen kannst du das Beispiel wiederherstellen.	«Saludo» desaparecerá de la biblioteca. Puedes recuperarlo en Ajustes.
+Oczekiwanie na przycisk…	Waiting for input…	Warte auf Eingabe…	Esperando una pulsación…
+Wyczyścić kolejkę?	Clear the queue?	Warteschlange leeren?	¿Vaciar la cola?
+Zapisane makra pozostaną w bibliotece.	Saved macros will stay in the library.	Gespeicherte Makros bleiben in der Bibliothek.	Las macros guardadas seguirán en la biblioteca.
+Wyczyść	Clear	Leeren	Vaciar
+Sekwencja {0}	Sequence {0}	Sequenz {0}	Secuencia {0}
+Najpierw nagraj i zapisz makro w zakładce Tworzenie.	First record and save a macro in Create.	Nimm unter Erstellen ein Makro auf und speichere es.	Primero graba y guarda una macro en Crear.
+Dodaj nagranie przyciskiem „+ Dodaj makro” lub kliknij je w bibliotece.	Select “+ Add macro” or click a recording in the library.	Wähle „+ Makro hinzufügen“ oder eine Aufnahme in der Bibliothek.	Pulsa «+ Añadir macro» o elige una grabación de la biblioteca.
+Wpisz od 1 do 9999 powtórzeń.	Enter 1 to 9999 repeats.	1 bis 9999 Wiederholungen eingeben.	Introduce de 1 a 9999 repeticiones.
+Mniej powtórzeń	Fewer repeats	Weniger Wiederholungen	Menos repeticiones
+Więcej powtórzeń	More repeats	Mehr Wiederholungen	Más repeticiones
+Przenieś wyżej	Move up	Nach oben	Subir
+Przenieś niżej	Move down	Nach unten	Bajar
+Usuń z kolejki	Remove from queue	Aus Warteschlange entfernen	Quitar de la cola
+Odtworzenia  ·  {0}	Plays  ·  {0}	Durchläufe  ·  {0}	Reproducciones  ·  {0}
+Wpisz nazwę nowego makra.	Enter a name for the new macro.	Namen für das neue Makro eingeben.	Escribe un nombre para la nueva macro.
+Każdy wiersz zostanie wykonany po kolei. Zapis utworzy osobne makro.	Rows run in order. Saving creates a separate macro.	Die Zeilen laufen der Reihe nach. Speichern erstellt ein eigenes Makro.	Las filas se ejecutan en orden. Al guardar se crea una macro independiente.
+Dodaj co najmniej jedno nagranie.	Add at least one recording.	Mindestens eine Aufnahme hinzufügen.	Añade al menos una grabación.
+Wpisz przerwę od 0 do 3 600 000 ms.	Enter a pause from 0 to 3,600,000 ms.	Pause von 0 bis 3.600.000 ms eingeben.	Introduce una pausa de 0 a 3 600 000 ms.
+Brakuje nagrania. Wybierz inne lub usuń ten wiersz.	Recording missing. Select another or remove this row.	Aufnahme fehlt. Wähle eine andere oder entferne die Zeile.	Falta una grabación. Elige otra o elimina esta fila.
+Nieprawidłowy czas nagrania.	Invalid recording duration.	Ungültige Aufnahmedauer.	Duración no válida.
+Skróć sekwencję. Limit wynosi 10 godzin lub 250 000 zdarzeń.	Shorten the sequence. Limit of 10 hours or 250,000 events.	Kürze die Sequenz auf höchstens 10 Stunden und 250.000 Ereignisse.	Acorta la secuencia. Límite de 10 horas o 250 000 eventos.
+Asysta cięcia włączona	Snap to edges on	Einrasten aktiv	Ajuste de corte activo
+Asysta cięcia wyłączona	Snap to edges off	Einrasten aus	Ajuste de corte inactivo
+Przyciąga cięcie do krawędzi przycisku. Alt chwilowo wyłącza asystę.	Snap cuts to press and release times. Hold Alt to bypass.	Schnitt an Tastenkanten ausrichten. Alt setzt die Hilfe kurz aus.	Ajusta el corte al pulsar o soltar. Mantén Alt para desactivarlo un momento.
+Włącz ruch kursora	Enable cursor movement	Mausbewegung aktivieren	Activa el movimiento
+Przed odtworzeniem	Before playback	Vor der Wiedergabe	Antes de reproducir
+Początek nagrania	Recording start	Aufnahmebeginn	Inicio de grabación
+Wyłączony	Off	Aus	Desactivado
+Pozycja sprzed odtwarzania	Position before playback	Position vor der Wiedergabe	Posición antes de reproducir
+Nieprawidłowy lub nieobsługiwany plik KeyTrim.	Invalid or unsupported KeyTrim file.	Ungültige oder nicht unterstützte KeyTrim-Datei.	Archivo KeyTrim no válido o incompatible.
+Eksportuj makro	Export macro	Makro exportieren	Exportar macro
+Plik .keytrim zawiera czytelne klawisze, czasy i pozycje myszy. Sprawdź, czy nagranie nie zawiera haseł lub prywatnych danych. Skrót i ustawienia pozostaną na tym komputerze.	A .keytrim file includes readable keys, times and mouse positions. Check for passwords or private data before sharing. Shortcuts and preferences stay on this PC.	Eine .keytrim-Datei enthält lesbare Tasten, Zeiten und Mauspositionen. Prüfe sie vor dem Teilen auf Passwörter und private Daten. Kürzel und Einstellungen bleiben auf diesem PC.	El archivo .keytrim contiene teclas legibles, tiempos y posiciones del ratón. Comprueba que no contenga contraseñas ni datos privados. El atajo y los ajustes se quedan en este equipo.
+Eksportuj	Export	Exportieren	Exportar
+Wybierz rozszerzenie .keytrim.	Use the .keytrim extension.	Die Endung .keytrim verwenden.	Usa la extensión .keytrim.
+Makro wyeksportowane do pliku .keytrim.	Macro exported as a .keytrim file.	Makro als .keytrim-Datei exportiert.	Macro exportada a un archivo .keytrim.
+Importuj makro	Import macro	Makro importieren	Importar macro
+Nie udało się otworzyć pliku. 	Could not open the file. 	Datei konnte nicht geöffnet werden. 	No se pudo abrir el archivo. 
+Otwarto szkic bez aktywnego skrótu. Przed odtworzeniem sprawdź wszystkie akcje. Obce makro może wysyłać prawdziwe polecenia. Zapisz je, aby dodać do biblioteki.	Opened as a draft without a shortcut. Check every action before playback. Shared macros can run real commands. Save to add it to your library.	Als Entwurf ohne Kürzel geöffnet. Prüfe vor dem Abspielen alle Aktionen. Fremde Makros können echte Befehle ausführen. Speichern fügt das Makro deiner Bibliothek hinzu.	Borrador abierto sin atajo. Revisa cada acción antes de reproducir. Las macros compartidas pueden ejecutar comandos reales. Guarda para añadirla a tu biblioteca.
+Tworzenie	Create	Erstellen	Crear
+Łączenie	Combine	Kombinieren	Combinar
+Importuj	Import	Importieren	Importar
+Otwórz plik .keytrim do sprawdzenia na osi.	Open a .keytrim file to review on the timeline.	Eine .keytrim-Datei auf der Zeitleiste prüfen.	Abre un archivo .keytrim para revisarlo en la línea de tiempo.
+Udostępnij całe wybrane makro w pliku .keytrim.	Share the entire selected macro as a .keytrim file.	Das gesamte Makro als .keytrim-Datei teilen.	Comparte toda la macro seleccionada en un archivo .keytrim.
+Zapisuje ruch myszy. Po wyłączeniu nadal nagrywa kliknięcia i przewijanie.	Records cursor movement. Turning it off keeps clicks and scrolling.	Zeichnet Bewegungen auf. Klicks und Scrollen bleiben auch bei ausgeschalteter Option erhalten.	Graba el movimiento del cursor. Si lo desactivas, aún graba clics y desplazamientos.
+Powrót kursora	Return cursor	Maus zurück	Volver cursor
+Po zakończeniu makra wraca do pozycji z początku nagrania. Pozycję wybierzesz w ustawieniach.	Returns the pointer to the start after playback. Choose the return position in Settings.	Setzt die Maus nach der Wiedergabe zurück. Die Position wählst du in den Einstellungen.	Al terminar devuelve el cursor a la posición inicial. Puedes elegirla en Ajustes.
+Przywróć pozycję kursora po makrze z ruchem myszy.	Restore the pointer after a mouse macro.	Maus nach einem Makro mit Bewegung zurücksetzen.	Restaura la posición del cursor al terminar una macro de ratón.
+Łączenie makr	Combine macros	Makros kombinieren	Combinar macros
+Kliknij makro w bibliotece, aby dodać je do kolejki.	Click a macro in the library to add it to the queue.	Klicke zum Hinzufügen auf ein Makro in der Bibliothek.	Haz clic en una macro de la biblioteca para añadirla a la cola.
++   Dodaj makro	+   Add macro	+   Makro hinzufügen	+   Añadir macro
+Kolejność odtwarzania	Playback order	Wiedergabereihenfolge	Orden de reproducción
+NAGRANIE	RECORDING	AUFNAHME	GRABACIÓN
+POWTÓRZENIA	REPEATS	WIEDERHOLUNGEN	REPETICIONES
+Przerwa między odtworzeniami	Pause between plays	Pause zwischen Durchläufen	Pausa entre reproducciones
+Podgląd sekwencji	Sequence preview	Sequenzvorschau	Vista previa de secuencia
+Połącz i zapisz	Combine and save	Verbinden und speichern	Combinar y guardar
+▶   Odtwórz	▶   Play	▶   Abspielen	▶   Reproducir
+Nazwa nowego makra	New macro name	Name des neuen Makros	Nombre de la nueva macro
+Pokaż makro przykładowe	Show example macro	Beispielmakro anzeigen	Mostrar macro de ejemplo
+Aktualizuj KeyTrim	Update KeyTrim	KeyTrim aktualisieren	Actualizar KeyTrim
+Aktualizuj	Update	Aktualisieren	Actualizar

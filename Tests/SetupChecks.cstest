@@ -1,0 +1,83 @@
+using System;
+using System.IO;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
+using System.Runtime.InteropServices;
+using System.Linq;
+
+namespace Packaging
+{
+    static class SetupChecks
+    {
+        [DllImport("msi.dll",CharSet=CharSet.Unicode)]static extern uint MsiConfigureProductEx(string product,int level,int state,string options);
+        [DllImport("msi.dll",CharSet=CharSet.Unicode)]static extern uint MsiEnableLog(uint mode,string path,uint options);
+        static void Fixture()
+        {
+            const string id="{9C6FCC30-1776-4200-8169-ADE9FD59C017}";
+            if(Install.MsiQueryProductState(id)==5)throw new IOException("Fixture is already installed. No changes were made.");
+            var msi=Path.GetFullPath("build/Fixture.msi");
+            string dir=Path.GetFullPath("build/trial-"+Guid.NewGuid().ToString("N"));
+            string folder=" INSTALLDIR=\""+dir+"\"";
+            Install.MsiSetInternalUI(2,IntPtr.Zero);
+            MsiEnableLog(0x1FFF,Path.GetFullPath("build/msi-test.log"),0);
+            try{
+                uint result=Install.MsiInstallProduct(msi,Install.Options(true,false)+folder);
+                Console.WriteLine("Install test code "+result);
+                if(result!=0)throw new IOException("Installation test failed.");
+                var files=Directory.GetFiles(dir,"*",SearchOption.AllDirectories);
+                foreach(string f in files)Console.WriteLine(Path.GetFileName(f));
+                foreach(var name in new[]{"KeyTrim.exe","KeyTrim-Source.zip","LICENSE.txt","ZASADY.txt"}) {
+                    if(!File.ReadAllBytes(Path.Combine(dir,name)).SequenceEqual(File.ReadAllBytes(name.EndsWith(".txt")?name:Path.Combine("build",name))))
+                        throw new IOException("File mismatch "+name);
+                }
+                if(files.Count(f=>f.EndsWith(".lnk"))!=2)throw new IOException("Shortcut count");
+                result=Install.MsiInstallProduct(msi,Install.Options(false,true)+folder);
+                Console.WriteLine("Repair without desktop shortcut code "+result);
+                if(result!=0||Directory.GetFiles(dir,"*.lnk",SearchOption.AllDirectories).Length!=1)throw new IOException("Repair or shortcut option failed");
+            }finally{
+                if(Install.MsiQueryProductState(id)==5) {
+                    var rc=MsiConfigureProductEx(id,0,2,"REMOVE=ALL REBOOT=ReallySuppress"+folder);
+                    Console.WriteLine("Uninstall test code "+rc);
+                    if(rc!=0 || File.Exists(Path.Combine(dir,"KeyTrim.exe")))throw new IOException("Uninstall failed");
+                }
+                MsiEnableLog(0,null,0);
+            }
+        }
+        [STAThread]public static int Main(string[] args)
+        {
+            try {
+                var app=new Application();
+                var wizard=new Wizard("pl");var root=(FrameworkElement)wizard.View.Content;
+                var language=wizard.Get<ComboBox>("InstallerLanguage");
+                foreach(int idx in new[]{1,2,3,0}){
+                    language.SelectedIndex=idx;
+                    if(KeyTrim.L.Index!=idx||wizard.Get<Button>("Next").Content.ToString()!=KeyTrim.L.T("Dalej   →")||!wizard.Get<TextBlock>("Legal").Text.Contains("MIT"))throw new Exception("Language");
+                }
+                wizard.Get<TextBlock>("Folder").Text=@"%LOCALAPPDATA%\Programs\KeyTrim";
+                var next=wizard.Get<Button>("Next");
+                var check=wizard.Get<CheckBox>("Agreement");
+                for(int i=0;i<5;i++){
+                    wizard.Page(i);
+                    root.Measure(new Size(800,520));root.Arrange(new Rect(0,0,800,520));root.UpdateLayout();
+                    var r=new RenderTargetBitmap(800,520,96,96,PixelFormats.Pbgra32);
+                    r.Render(root);
+                    using(var s=File.Create("build/setup"+i+".png")) {
+                        var enc=new PngBitmapEncoder();enc.Frames.Add(BitmapFrame.Create(r));enc.Save(s);
+                    }
+                    if(i==1){
+                        if(next.IsEnabled||check.IsChecked==true)throw new Exception("Initial consent");
+                        check.IsChecked=true;if(!next.IsEnabled)throw new Exception("Consent not enabled");
+                        check.IsChecked=false;if(next.IsEnabled)throw new Exception("Consent not disabled");
+                    }
+                }
+                using(var s=Install.Resource("KeyTrim.msi"))
+                using(var target=File.Create("build/embedded-test.msi"))s.CopyTo(target);
+                Console.WriteLine("Setup OK. Rendered five views. Verified opt-in. Extracted embedded package.");
+                if(args.Contains("fixture"))Fixture();
+                return 0;
+            }catch(Exception e){Console.WriteLine(e);return 1;}
+        }
+    }
+}

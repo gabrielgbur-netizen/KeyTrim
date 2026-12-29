@@ -1,0 +1,23 @@
+KeyTrim 1.2   /   Nutzung und Datenschutz
+
+Lizenz und Weitergabe
+
+Code, Installationsprogramm und Dokumentation stehen unter der MIT-Lizenz. Du darfst sie nutzen, ändern und weitergeben. Behalte Urheberrechts- und Lizenzhinweise in Kopien und wesentlichen Teilen bei. Der englische Lizenztext unten regelt Gewährleistung und Haftung. Diese Hinweise ergänzen keine Lizenzbedingungen und lassen zwingende Rechte unberührt. Das bereitgestellte K-Logo wurde mit ChatGPT erzeugt. Die Codelizenz gewährt keine Rechte an fremden Marken.
+
+Aufnahme
+
+Nach Bestätigung und Countdown erfasst KeyTrim Tastatur- und Maustastendrücke, Loslassen, Zeiten, Positionen, Scrollen und optional Mausbewegungen. Die Aufnahme läuft auch minimiert in anderen Fenstern. Der Timer bleibt sichtbar. F8 oder Stopp beendet die Aufnahme.
+
+Keine Passwörter, Anmeldecodes oder privaten Daten eingeben. Auch verdeckte Eingaben können erfasst werden. Nimm eigene Aktionen auf. Informiere andere vor der Aufnahme und hole ihre Einwilligung ein. Die Bestätigung im Installationsprogramm ersetzt diese nicht.
+
+Lokale Daten
+
+Keine Telemetrie, Übertragung, Bild- oder Tonaufnahme. Bis zum Speichern bleibt die Aufnahme im Arbeitsspeicher. Windows schützt Makros und Kürzel für dein Konto. Wer dieses Konto nutzt, hat Zugriff. Speicherort ist %LOCALAPPDATA%\KeyTrim\Macros oder der vorhandene Ordner KeyStrike\Macros, wenn keine KeyTrim-Bibliothek besteht. Änderungen dort betreffen beide Versionen. Einstellungen liegen in %LOCALAPPDATA%\KeyTrim\preferences.ini. Daten bleiben nach der Deinstallation erhalten. Lösche Makros bei Bedarf aus der Bibliothek. Der enthaltene Quellcode enthält keine persönlichen Makros.
+
+Weitergabe
+
+Der Export legt eine lesbare .keytrim-Datei mit Tasten, Zeiten, Startposition und Mausaktionen ohne Bibliotheksschutz an. Prüfe sie vor dem Teilen auf private Daten. Importe öffnen sich als Entwurf ohne Kürzel. Prüfe alle Aktionen vor der Wiedergabe. Makros können echte Befehle ausführen. Die letzten wiedergegebenen Tasten erscheinen auf dem Bildschirm. Kombinierte Makros und Exporte sind unabhängige Kopien und bleiben beim Löschen des Originals erhalten.
+
+Wiedergabe
+
+Nutze zuerst die Vorschau. Die Wiedergabe sendet echte Eingaben an das aktive Fenster. Prüfe Tastaturlayout und Mausposition. Esc stoppt die Wiedergabe. Beachte die Regeln anderer Dienste. Aktivierte Kürzel funktionieren im Hintergrund ohne Aufnahme. Ctrl + Shift + F12 deaktiviert alle. Nach einem Neustart erneut aktivieren.

@@ -1,0 +1,23 @@
+KeyTrim 1.2   /   Usage and privacy
+
+License and sharing
+
+The code, installer and documentation use the MIT license. You may use, modify and share them. Keep the copyright and license notices in copies and substantial portions. The English MIT text below covers warranties and liability. These notes add no license restrictions and do not limit mandatory rights. The supplied K logo was generated in ChatGPT. The code license grants no rights to others' trademarks.
+
+Recording
+
+After you confirm and the countdown ends, KeyTrim records key and mouse presses and releases, times, pointer positions, scrolling and optional cursor movement. Recording continues in other windows and while minimized. The timer remains visible. Stop using F8 or Stop.
+
+Never enter passwords, login codes or private information during recording. Even masked characters can be captured. Record your own actions. Inform others and obtain their consent before recording their actions. Installer consent cannot replace theirs.
+
+Local data
+
+No telemetry, upload, video or audio. A recording stays in memory until you save it. Windows protects saved macros and shortcuts for your current account. Anyone using that account can access them. Storage is %LOCALAPPDATA%\KeyTrim\Macros or your existing KeyStrike\Macros folder if there is no KeyTrim library. Changes to a shared library affect both versions. Preferences are in %LOCALAPPDATA%\KeyTrim\preferences.ini. Uninstalling leaves your data. Delete unwanted macros from the library. The installer includes source code without personal recordings.
+
+Sharing
+
+Export writes a readable .keytrim file containing keys, times, starting position and mouse actions without Windows library protection. Check for private data before sharing. Imports open as drafts without shortcuts. Inspect all actions before playback. Macros can issue real commands. The overlay displays recently played keys on your screen. Combined macros and exports contain independent copies that remain when you delete the source.
+
+Playback
+
+Preview before playing. Playback sends real actions to the active window. Check the keyboard layout and mouse positions. Esc stops playback. Respect the rules of services you use. Enabled shortcuts work in the background without starting recording. Ctrl + Shift + F12 disables them all. Enable again after restarting.
