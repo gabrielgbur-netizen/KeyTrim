@@ -2,7 +2,7 @@
 
 **Edytor makr klawiatury i myszy dla Windows 10 i 11.** Nagraj sekwencję, przytnij ją na osi czasu i uruchamiaj jednym skrótem. Możesz edytować czas przytrzymania i przerwy w milisekundach, łączyć nagrania i wymieniać się plikami `.keytrim`.
 
-[Pobierz KeyTrim 1.2.2](https://github.com/gabrielgbur-netizen/KeyTrim/releases/tag/v1.2.2) · [Instrukcja budowania](#kompilacja-ze-źródeł) · [Zasady i prywatność](ZASADY.txt) · [Licencja MIT](LICENSE.txt)
+[Strona programu i pobieranie](https://keytrim.carvedhill64.chatgpt.site/) · [Wydanie 1.2.2 na GitHubie](https://github.com/gabrielgbur-netizen/KeyTrim/releases/tag/v1.2.2) · [Instrukcja budowania](#kompilacja-ze-źródeł) · [Zasady i prywatność](ZASADY.txt) · [Licencja MIT](LICENSE.txt)
 
 ![KeyTrim z przykładowym nagraniem na osi czasu](docs/KeyTrim.png)
 
@@ -68,7 +68,7 @@ Lokalny edytor makr klawiatury i myszy dla Windows 10 i 11. Wymaga .NET Framewor
 
 ## Kompilacja ze źródeł
 
-Rozpakuj ZIP. Potrzebujesz Windows, PowerShell, .NET SDK 8 lub nowszego, .NET Framework 4.7.2 lub nowszego oraz systemowego narzędzia makecab. Projekt nie pobiera paczek z internetu.
+Sklonuj repozytorium lub rozpakuj ZIP. Potrzebujesz Windows, PowerShell, .NET SDK 8 lub nowszego, .NET Framework 4.7.2 lub nowszego oraz systemowego narzędzia makecab. Projekt nie pobiera paczek z internetu.
 
 W PowerShell przejdź do katalogu repozytorium lub do rozpakowanego folderu z plikiem `Build.ps1`. Wykonaj kolejne polecenia po pomyślnym zakończeniu poprzedniego.
 
